@@ -1,7 +1,7 @@
-- **Nama** : Stevanus Cahya Anggara
-- **NIM**  : 123140038
+- **Nama** : Annisa Al-Qoriah
+- **NIM**  : 123140030
 
-![Screenshoot](https://github.com/user-attachments/assets/cfeefaac-91e1-4562-972f-9dad0340b204)
+![Gambar](https://github.com/user-attachments/assets/213186f8-1f20-4475-9ca8-b4c4cf26538d)
 
 
 ---
